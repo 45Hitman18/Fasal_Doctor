@@ -1,0 +1,74 @@
+{
+  "Tomato___Early_blight": {
+    "cause": "fungal",
+    "severity": "medium",
+    "en": {
+      "immediate_action": "Prune lower infected leaves and ensure the plant foliage remains dry.",
+      "treatment": "Spray Mancozeb (Indofil M-45) or Copper Oxychloride at 2g/liter of water.",
+      "prevention": "Practice crop rotation and avoid overhead watering."
+    },
+    "hi": {
+      "immediate_action": "नीचे की संक्रमित पत्तियों को छाँटें और सुनिश्चित करें कि पौधे की पत्तियां सूखी रहें।",
+      "treatment": "मैन्कोजेब (इंडोफिल एम-45) या कॉपर ऑक्सीक्लोराइड 2 ग्राम/लीटर पानी में स्प्रे करें।",
+      "prevention": "फसल चक्र अपनाएं और ऊपर से पानी देने से बचें।"
+    },
+    "gu": {
+      "immediate_action": "ચેપગ્રસ્ત નીચેના પાંદડા કાપી નાખો અને ખાતરી કરો કે છોડના પાંદડા સૂકા રહે.",
+      "treatment": "મેન્કોઝેબ (ઇન્ડોફિલ એમ-45) અથવા કોપર ઓક્સિક્લોરાઇડ 2 ગ્રામ/લિટર પાણીમાં છાંટો.",
+      "prevention": "પાકની ફેરબદલી કરો અને ઉપરથી પાણી આપવાનું ટાળો."
+    },
+    "mr": {
+      "immediate_action": "खालची संक्रमित पाने छाटून टाका आणि झाडाची पाने कोरडी राहतील याची खात्री करा.",
+      "treatment": "मॅन्कोझेब (इंडोफिल एम-45) किंवा कॉपर ऑक्सीक्लोराइड 2 ग्रॅम/लीटर पाण्यात फवारा.",
+      "prevention": "पीक फेरपालट पद्धत अवलंबा आणि वरून पाणी देणे टाळा."
+    }
+  },
+  "Potato___Late_blight": {
+    "cause": "fungal",
+    "severity": "high",
+    "en": {
+      "immediate_action": "Destroy heavily infected plants immediately to prevent rapid spread.",
+      "treatment": "Apply Ridomil Gold (Metalaxyl + Mancozeb) at 2.5g/liter.",
+      "prevention": "Use certified disease-free seed tubers for planting."
+    },
+    "hi": {
+      "immediate_action": "तेजी से फैलने से रोकने के लिए अत्यधिक संक्रमित पौधों को तुरंत नष्ट कर दें।",
+      "treatment": "रिडोमिल गोल्ड (मेटालैक्सिल + मैन्कोजेब) 2.5 ग्राम/लीटर की दर से लगाएं।",
+      "prevention": "रोपण के लिए प्रमाणित रोग मुक्त बीज कंदों का उपयोग करें।"
+    },
+    "gu": {
+      "immediate_action": "ઝડપી ફેલાવો અટકાવવા માટે ભારે ચેપગ્રસ્ત છોડનો તાત્કાલિક નાશ કરો.",
+      "treatment": "રિડોમિલ ગોલ્ડ (મેટાલૈક્સિલ + મેન્કોઝેબ) 2.5 ગ્રામ/લિટર પ્રમાણે લાગુ કરો.",
+      "prevention": "વાવેતર માટે પ્રમાણિત રોગ મુક્ત બીજનો ઉપયોગ કરો."
+    },
+    "mr": {
+      "immediate_action": "जलद प्रसार रोखण्यासाठी अत्यंत संक्रमित झाडे त्वरित नष्ट करा.",
+      "treatment": "रिडोमिल गोल्ड (मेटालॅक्सिल + मॅन्कोझेब) 2.5 ग्रॅम/लीटर दराने फवारा.",
+      "prevention": "लागवडीसाठी प्रमाणित रोगमुक्त बियाणे वापरा."
+    }
+  },
+  "Wheat___Leaf_rust": {
+    "cause": "fungal",
+    "severity": "medium",
+    "en": {
+      "immediate_action": "Monitor the field regularly and check for orange pustules on leaves.",
+      "treatment": "Spray Propiconazole (Tilt 25% EC) at 1ml/liter of water.",
+      "prevention": "Grow rust-resistant wheat varieties suited for your region."
+    },
+    "hi": {
+      "immediate_action": "नियमित रूप से खेत की निगरानी करें और पत्तियों पर नारंगी रंग के धब्बों की जांच करें।",
+      "treatment": "प्रोपिकोनाजोल (टिल्ट 25% ईसी) का 1 मिली/लीटर पानी में छिड़काव करें।",
+      "prevention": "अपने क्षेत्र के लिए उपयुक्त जंग-प्रतिरोधी गेहूं की किस्में उगाएं।"
+    },
+    "gu": {
+      "immediate_action": "નિયમિતપણે ખેતરનું નિરીક્ષણ કરો અને પાંદડા પર નારંગી રંગના ચાંદા તપાસો.",
+      "treatment": "પ્રોપીકોનાઝોલ (ટિલ્ટ 25% EC) 1 મિલી/લિટર પાણીમાં છાંટો.",
+      "prevention": "તમારા વિસ્તાર માટે અનુકૂળ રસ્ટ-પ્રતિરોધક ઘઉંની જાતો ઉગાડો."
+    },
+    "mr": {
+      "immediate_action": "नियमितपणे शेताचे निरीक्षण करा आणि पानांवर केशरी रंगाचे ठिपके तपासा.",
+      "treatment": "प्रोपिकोनाझोल (टिल्ट 25% ईसी) 1 मिली/लीटर पाण्यात फवारा.",
+      "prevention": "तुमच्या भागासाठी योग्य तांबेरा-प्रतिबंधक गव्हाचे वाण वापरा."
+    }
+  }
+}

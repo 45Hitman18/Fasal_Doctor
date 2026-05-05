@@ -1,0 +1,310 @@
+{
+    "label_map": {
+        "0": "Apple___Apple_scab",
+        "1": "Apple___Black_rot",
+        "2": "Apple___Cedar_apple_rust",
+        "3": "Apple___healthy",
+        "4": "Blueberry___healthy",
+        "5": "Cherry_(including_sour)___Powdery_mildew",
+        "6": "Cherry_(including_sour)___healthy",
+        "7": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "8": "Corn_(maize)___Common_rust_",
+        "9": "Corn_(maize)___Northern_Leaf_Blight",
+        "10": "Corn_(maize)___healthy",
+        "11": "Grape___Black_rot",
+        "12": "Grape___Esca_(Black_Measles)",
+        "13": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "14": "Grape___healthy",
+        "15": "Orange___Haunglongbing_(Citrus_greening)",
+        "16": "Peach___Bacterial_spot",
+        "17": "Peach___healthy",
+        "18": "Pepper,_bell___Bacterial_spot",
+        "19": "Pepper,_bell___healthy",
+        "20": "Potato___Early_blight",
+        "21": "Potato___Late_blight",
+        "22": "Potato___healthy",
+        "23": "Raspberry___healthy",
+        "24": "Soybean___healthy",
+        "25": "Squash___Powdery_mildew",
+        "26": "Strawberry___Leaf_scorch",
+        "27": "Strawberry___healthy",
+        "28": "Tomato___Bacterial_spot",
+        "29": "Tomato___Early_blight",
+        "30": "Tomato___Late_blight",
+        "31": "Tomato___Leaf_Mold",
+        "32": "Tomato___Septoria_leaf_spot",
+        "33": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "34": "Tomato___Target_Spot",
+        "35": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "36": "Tomato___Tomato_mosaic_virus",
+        "37": "Tomato___healthy"
+    },
+    "human_map": {
+        "0": {
+            "raw": "Apple___Apple_scab",
+            "en": "Apple Apple scab",
+            "hi": "Apple Apple scab (Hindi)",
+            "gu": "Apple Apple scab (Gujarati)",
+            "mr": "Apple Apple scab (Marathi)"
+        },
+        "1": {
+            "raw": "Apple___Black_rot",
+            "en": "Apple Black rot",
+            "hi": "Apple Black rot (Hindi)",
+            "gu": "Apple Black rot (Gujarati)",
+            "mr": "Apple Black rot (Marathi)"
+        },
+        "2": {
+            "raw": "Apple___Cedar_apple_rust",
+            "en": "Apple Cedar apple rust",
+            "hi": "Apple Cedar apple rust (Hindi)",
+            "gu": "Apple Cedar apple rust (Gujarati)",
+            "mr": "Apple Cedar apple rust (Marathi)"
+        },
+        "3": {
+            "raw": "Apple___healthy",
+            "en": "Apple healthy",
+            "hi": "Apple healthy (Hindi)",
+            "gu": "Apple healthy (Gujarati)",
+            "mr": "Apple healthy (Marathi)"
+        },
+        "4": {
+            "raw": "Blueberry___healthy",
+            "en": "Blueberry healthy",
+            "hi": "Blueberry healthy (Hindi)",
+            "gu": "Blueberry healthy (Gujarati)",
+            "mr": "Blueberry healthy (Marathi)"
+        },
+        "5": {
+            "raw": "Cherry_(including_sour)___Powdery_mildew",
+            "en": "Cherry (including sour) Powdery mildew",
+            "hi": "Cherry (including sour) Powdery mildew (Hindi)",
+            "gu": "Cherry (including sour) Powdery mildew (Gujarati)",
+            "mr": "Cherry (including sour) Powdery mildew (Marathi)"
+        },
+        "6": {
+            "raw": "Cherry_(including_sour)___healthy",
+            "en": "Cherry (including sour) healthy",
+            "hi": "Cherry (including sour) healthy (Hindi)",
+            "gu": "Cherry (including sour) healthy (Gujarati)",
+            "mr": "Cherry (including sour) healthy (Marathi)"
+        },
+        "7": {
+            "raw": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+            "en": "Corn (maize) Cercospora leaf spot Gray leaf spot",
+            "hi": "Corn (maize) Cercospora leaf spot Gray leaf spot (Hindi)",
+            "gu": "Corn (maize) Cercospora leaf spot Gray leaf spot (Gujarati)",
+            "mr": "Corn (maize) Cercospora leaf spot Gray leaf spot (Marathi)"
+        },
+        "8": {
+            "raw": "Corn_(maize)___Common_rust_",
+            "en": "Corn (maize) Common rust",
+            "hi": "Corn (maize) Common rust (Hindi)",
+            "gu": "Corn (maize) Common rust (Gujarati)",
+            "mr": "Corn (maize) Common rust (Marathi)"
+        },
+        "9": {
+            "raw": "Corn_(maize)___Northern_Leaf_Blight",
+            "en": "Corn (maize) Northern Leaf Blight",
+            "hi": "Corn (maize) Northern Leaf Blight (Hindi)",
+            "gu": "Corn (maize) Northern Leaf Blight (Gujarati)",
+            "mr": "Corn (maize) Northern Leaf Blight (Marathi)"
+        },
+        "10": {
+            "raw": "Corn_(maize)___healthy",
+            "en": "Corn (maize) healthy",
+            "hi": "Corn (maize) healthy (Hindi)",
+            "gu": "Corn (maize) healthy (Gujarati)",
+            "mr": "Corn (maize) healthy (Marathi)"
+        },
+        "11": {
+            "raw": "Grape___Black_rot",
+            "en": "Grape Black rot",
+            "hi": "Grape Black rot (Hindi)",
+            "gu": "Grape Black rot (Gujarati)",
+            "mr": "Grape Black rot (Marathi)"
+        },
+        "12": {
+            "raw": "Grape___Esca_(Black_Measles)",
+            "en": "Grape Esca (Black Measles)",
+            "hi": "Grape Esca (Black Measles) (Hindi)",
+            "gu": "Grape Esca (Black Measles) (Gujarati)",
+            "mr": "Grape Esca (Black Measles) (Marathi)"
+        },
+        "13": {
+            "raw": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+            "en": "Grape Leaf blight (Isariopsis Leaf Spot)",
+            "hi": "Grape Leaf blight (Isariopsis Leaf Spot) (Hindi)",
+            "gu": "Grape Leaf blight (Isariopsis Leaf Spot) (Gujarati)",
+            "mr": "Grape Leaf blight (Isariopsis Leaf Spot) (Marathi)"
+        },
+        "14": {
+            "raw": "Grape___healthy",
+            "en": "Grape healthy",
+            "hi": "Grape healthy (Hindi)",
+            "gu": "Grape healthy (Gujarati)",
+            "mr": "Grape healthy (Marathi)"
+        },
+        "15": {
+            "raw": "Orange___Haunglongbing_(Citrus_greening)",
+            "en": "Orange Haunglongbing (Citrus greening)",
+            "hi": "Orange Haunglongbing (Citrus greening) (Hindi)",
+            "gu": "Orange Haunglongbing (Citrus greening) (Gujarati)",
+            "mr": "Orange Haunglongbing (Citrus greening) (Marathi)"
+        },
+        "16": {
+            "raw": "Peach___Bacterial_spot",
+            "en": "Peach Bacterial spot",
+            "hi": "Peach Bacterial spot (Hindi)",
+            "gu": "Peach Bacterial spot (Gujarati)",
+            "mr": "Peach Bacterial spot (Marathi)"
+        },
+        "17": {
+            "raw": "Peach___healthy",
+            "en": "Peach healthy",
+            "hi": "Peach healthy (Hindi)",
+            "gu": "Peach healthy (Gujarati)",
+            "mr": "Peach healthy (Marathi)"
+        },
+        "18": {
+            "raw": "Pepper,_bell___Bacterial_spot",
+            "en": "Pepper, bell Bacterial spot",
+            "hi": "Pepper, bell Bacterial spot (Hindi)",
+            "gu": "Pepper, bell Bacterial spot (Gujarati)",
+            "mr": "Pepper, bell Bacterial spot (Marathi)"
+        },
+        "19": {
+            "raw": "Pepper,_bell___healthy",
+            "en": "Pepper, bell healthy",
+            "hi": "Pepper, bell healthy (Hindi)",
+            "gu": "Pepper, bell healthy (Gujarati)",
+            "mr": "Pepper, bell healthy (Marathi)"
+        },
+        "20": {
+            "raw": "Potato___Early_blight",
+            "en": "Potato Early blight",
+            "hi": "Potato Early blight (Hindi)",
+            "gu": "Potato Early blight (Gujarati)",
+            "mr": "Potato Early blight (Marathi)"
+        },
+        "21": {
+            "raw": "Potato___Late_blight",
+            "en": "Potato Late blight",
+            "hi": "Potato Late blight (Hindi)",
+            "gu": "Potato Late blight (Gujarati)",
+            "mr": "Potato Late blight (Marathi)"
+        },
+        "22": {
+            "raw": "Potato___healthy",
+            "en": "Potato healthy",
+            "hi": "Potato healthy (Hindi)",
+            "gu": "Potato healthy (Gujarati)",
+            "mr": "Potato healthy (Marathi)"
+        },
+        "23": {
+            "raw": "Raspberry___healthy",
+            "en": "Raspberry healthy",
+            "hi": "Raspberry healthy (Hindi)",
+            "gu": "Raspberry healthy (Gujarati)",
+            "mr": "Raspberry healthy (Marathi)"
+        },
+        "24": {
+            "raw": "Soybean___healthy",
+            "en": "Soybean healthy",
+            "hi": "Soybean healthy (Hindi)",
+            "gu": "Soybean healthy (Gujarati)",
+            "mr": "Soybean healthy (Marathi)"
+        },
+        "25": {
+            "raw": "Squash___Powdery_mildew",
+            "en": "Squash Powdery mildew",
+            "hi": "Squash Powdery mildew (Hindi)",
+            "gu": "Squash Powdery mildew (Gujarati)",
+            "mr": "Squash Powdery mildew (Marathi)"
+        },
+        "26": {
+            "raw": "Strawberry___Leaf_scorch",
+            "en": "Strawberry Leaf scorch",
+            "hi": "Strawberry Leaf scorch (Hindi)",
+            "gu": "Strawberry Leaf scorch (Gujarati)",
+            "mr": "Strawberry Leaf scorch (Marathi)"
+        },
+        "27": {
+            "raw": "Strawberry___healthy",
+            "en": "Strawberry healthy",
+            "hi": "Strawberry healthy (Hindi)",
+            "gu": "Strawberry healthy (Gujarati)",
+            "mr": "Strawberry healthy (Marathi)"
+        },
+        "28": {
+            "raw": "Tomato___Bacterial_spot",
+            "en": "Tomato Bacterial spot",
+            "hi": "Tomato Bacterial spot (Hindi)",
+            "gu": "Tomato Bacterial spot (Gujarati)",
+            "mr": "Tomato Bacterial spot (Marathi)"
+        },
+        "29": {
+            "raw": "Tomato___Early_blight",
+            "en": "Tomato Early blight",
+            "hi": "Tomato Early blight (Hindi)",
+            "gu": "Tomato Early blight (Gujarati)",
+            "mr": "Tomato Early blight (Marathi)"
+        },
+        "30": {
+            "raw": "Tomato___Late_blight",
+            "en": "Tomato Late blight",
+            "hi": "Tomato Late blight (Hindi)",
+            "gu": "Tomato Late blight (Gujarati)",
+            "mr": "Tomato Late blight (Marathi)"
+        },
+        "31": {
+            "raw": "Tomato___Leaf_Mold",
+            "en": "Tomato Leaf Mold",
+            "hi": "Tomato Leaf Mold (Hindi)",
+            "gu": "Tomato Leaf Mold (Gujarati)",
+            "mr": "Tomato Leaf Mold (Marathi)"
+        },
+        "32": {
+            "raw": "Tomato___Septoria_leaf_spot",
+            "en": "Tomato Septoria leaf spot",
+            "hi": "Tomato Septoria leaf spot (Hindi)",
+            "gu": "Tomato Septoria leaf spot (Gujarati)",
+            "mr": "Tomato Septoria leaf spot (Marathi)"
+        },
+        "33": {
+            "raw": "Tomato___Spider_mites Two-spotted_spider_mite",
+            "en": "Tomato Spider mites Two-spotted spider mite",
+            "hi": "Tomato Spider mites Two-spotted spider mite (Hindi)",
+            "gu": "Tomato Spider mites Two-spotted spider mite (Gujarati)",
+            "mr": "Tomato Spider mites Two-spotted spider mite (Marathi)"
+        },
+        "34": {
+            "raw": "Tomato___Target_Spot",
+            "en": "Tomato Target Spot",
+            "hi": "Tomato Target Spot (Hindi)",
+            "gu": "Tomato Target Spot (Gujarati)",
+            "mr": "Tomato Target Spot (Marathi)"
+        },
+        "35": {
+            "raw": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+            "en": "Tomato Tomato Yellow Leaf Curl Virus",
+            "hi": "Tomato Tomato Yellow Leaf Curl Virus (Hindi)",
+            "gu": "Tomato Tomato Yellow Leaf Curl Virus (Gujarati)",
+            "mr": "Tomato Tomato Yellow Leaf Curl Virus (Marathi)"
+        },
+        "36": {
+            "raw": "Tomato___Tomato_mosaic_virus",
+            "en": "Tomato Tomato mosaic virus",
+            "hi": "Tomato Tomato mosaic virus (Hindi)",
+            "gu": "Tomato Tomato mosaic virus (Gujarati)",
+            "mr": "Tomato Tomato mosaic virus (Marathi)"
+        },
+        "37": {
+            "raw": "Tomato___healthy",
+            "en": "Tomato healthy",
+            "hi": "Tomato healthy (Hindi)",
+            "gu": "Tomato healthy (Gujarati)",
+            "mr": "Tomato healthy (Marathi)"
+        }
+    }
+}

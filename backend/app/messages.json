@@ -1,0 +1,38 @@
+{
+  "en": {
+    "welcome": "Welcome to Fasal Doctor! 🌿 Please send a photo of your infected crop for instant analysis.",
+    "processing": "Analyzing your crop photo... Please wait 3 seconds. ⏳",
+    "too_unclear": "I couldn't identify the disease clearly. Please send a clearer, well-lit photo. 📸",
+    "positive_feedback": "Glad to be of help! Take good care of your crops. 🌱",
+    "negative_feedback": "Apologies for the inconvenience. A human expert will contact you shortly to assist.",
+    "help_menu": "Fasal Doctor Help:\n1. Send a crop photo for analysis\n2. Text 'EXPERT' for human support\n3. Text 'WEATHER' for agro-updates.",
+    "error": "An error occurred while processing your request. Please try again."
+  },
+  "hi": {
+    "welcome": "नमस्ते! मैं फसल डॉक्टर हूं। अपनी फसल की फोटो भेजें और मैं तुरंत बीमारी का पता लगा दूंगा। 📸",
+    "processing": "आपकी फसल की तस्वीर का विश्लेषण किया जा रहा है... कृपया प्रतीक्षा करें। ⏳",
+    "too_unclear": "मैं बीमारी की पहचान ठीक से नहीं कर पाया। कृपया एक साफ फोटो भेजें।",
+    "positive_feedback": "मदद करके खुशी हुई! अपनी फसलों का अच्छे से ध्यान रखें। 🌱",
+    "negative_feedback": "असुविधा के लिए खेद है। जल्द ही एक विशेषज्ञ आपसे संपर्क करेंगे।",
+    "help_menu": "फसल डॉक्टर सहायता:\n1. विश्लेषण के लिए फोटो भेजें\n2. विशेषज्ञ सहायता हेतु 'EXPERT' लिखें\n3. मौसम के लिए 'WEATHER' लिखें।",
+    "error": "अनुरोध संसाधित करते समय त्रुटि हुई। दोबारा प्रयास करें।"
+  },
+  "gu": {
+    "welcome": "નમસ્તે! હું ફસલ ડૉક્ટર છું. તમારી ફસલનો ફોટો મોકલો અને હું તરત જ રોગની માહિતી આપીશ. 📸",
+    "processing": "પાકના ફોટાનું વિશ્લેષણ થઈ રહ્યું છે... કૃપા કરીને રાહ જુઓ. ⏳",
+    "too_unclear": "હું રોગ સ્પષ્ટ રીતે ઓળખી શક્યો નથી. કૃપા કરીને વધુ સ્પષ્ટ ફોટો મોકલો.",
+    "positive_feedback": "મદદ કરીને આનંદ થયો! તમારા પાકની કાળજી રાખો. 🌱",
+    "negative_feedback": "અસુવિધા માટે માફી. માનવ નિષ્ણાત ટૂંક સમયમાં તમારો સંપર્ક કરશે.",
+    "help_menu": "સહાય મેનુ:\n1. પાકનો ફોટો મોકલો\n2. નિષ્ણાત માટે 'EXPERT' લખો\n3. હવામાન માટે 'WEATHER' લખો.",
+    "error": "તમારી વિનંતી પર પ્રક્રિયા કરવામાં સમસ્યા આવી છે. કૃપા કરીને ફરી પ્રયાસ કરો."
+  },
+  "mr": {
+    "welcome": "नमस्कार! मी फसल डॉक्टर आहे. कृपया आपल्या आजारी पिकाचा फोटो पाठवा. 📸",
+    "processing": "आपल्या पिकाच्या फोटोचे विश्लेषण सुरू आहे... कृपया थांबा. ⏳",
+    "too_unclear": "मी रोगाची स्पष्ट ओळख पटवू शकलो नाही. कृपया एक चांगला फोटो पाठवा.",
+    "positive_feedback": "मदत करण्यात आनंद झाला! आपल्या पिकांची काळजी घ्या. 🌱",
+    "negative_feedback": "अडचणीबद्दल क्षमस्व. एक तज्ज्ञ लवकरच तुमच्याशी संपर्क साधेल.",
+    "help_menu": "मदत मेनू:\n1. पिकाचा फोटो पाठवा\n2. तज्ज्ञांसाठी 'EXPERT' पाठवा\n3. हवामानासाठी 'WEATHER' पाठवा.",
+    "error": "प्रक्रिया करताना समस्या उद्भवली. पुन्हा प्रयत्न करा."
+  }
+}
